@@ -13,3 +13,6 @@ This arc covers a Category I hunt after a ███████ Sin was detected
 
 
 The end of this arc leads to (Arc Number 2)
+
+
+#sessionrecap #stainedheart 

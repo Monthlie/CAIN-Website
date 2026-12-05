@@ -41,3 +41,7 @@ Playful but motivated, dedicated and focused when there's a job to do, striving 
 ## Notes
 - Used to lose to his boss at Mahjong on purpose to spare his ego
 - [His playlist]([https://open.spotify.com/playlist/2qqKFgdUOPOt6x2UQLMS59?si=54faec984b6d44aa](https://open.spotify.com/playlist/2qqKFgdUOPOt6x2UQLMS59?si=54faec984b6d44aa))
+
+
+
+#playercharacter #X13 #CAINOP 

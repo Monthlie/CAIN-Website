@@ -39,3 +39,7 @@ Zanka is a cold pragmatist, though he is stubbornly able to look past bad situat
 ## Notes
 - Zanka's execution date is currently listed for **April 11, 2027.**
 - Human staff are terrified of Zanka and some have petitioned AUTHORITY for an expedited execution date.
+
+
+
+#playercharacter #X13 #CAINOP 

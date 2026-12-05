@@ -39,3 +39,7 @@ Cas is an outwardly friendly and outgoing person that has a knack for connecting
 - Cold to the touch, great cup holder
 - Cas doesn't have a canon height (that I remember) and weight so I just gave him Roland's height
 - [This sketch reminds Mothy of Cas](https://youtu.be/wa1P32dgdxw?si=T6mHjF8cCN52Vczx)
+
+
+
+#playercharacter #X13 #CAINOP 

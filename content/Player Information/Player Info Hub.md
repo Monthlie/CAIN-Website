@@ -1,4 +1,4 @@
-- [[index]| Main Hub]
+- [[index | Premise]]
 - [[House Rules]]
 - [[Making Your Character]]
 - [[Downtime]]
@@ -6,4 +6,4 @@
 - [[Overseeing]]
 - [[Recreation]]
 - [[Requisitions]]
-- Coming Soon: List of stuff you can buy with scrip
+- [[Kit Expansion]]

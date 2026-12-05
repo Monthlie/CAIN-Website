@@ -40,3 +40,7 @@ Ken'ichi is mysterious and aloof, not speaking much unless necessary. When he do
 ## Notes
 - Ken'ichi has been provided single-room accommodations to provide him a room without windows.
 - Ken'ichi is Mexican.
+
+
+
+#playercharacter #X13 #CAINOP 

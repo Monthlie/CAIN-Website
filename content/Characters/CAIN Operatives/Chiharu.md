@@ -11,7 +11,7 @@
 >   |  | 
 >  ---|---| 
 > XID / CID | X01242
-> Blasphemy | Flux
+> Blasphemy | Bind
 > Agenda | NA
 > Sex | F
 > HT | 150 cm
@@ -29,10 +29,10 @@ Chiharu is a young woman with a noticeable scar across her face apart of Cohort 
 Chiharu doesn't take anything seriously. She enjoys annoying people while acting calm and polite. She seems to thrive off of negative attention.
 
 ## Abilities
-- Standard applications of Flux
+- Chiharu has bound a Sin called 'Hack Writer.' It oscillates between excessively praising her to excessively berating her.
 
 ## History
-- Chiharu is Japanese. She was recovered from Tokyo after being busted for robbing her place of work using Flux.
+- Chiharu is Japanese and used to work as a mangaka for a certain shonen company.
 
 ## Relationships
 - [[Useless]]. Despite being the victim of a violent altercation at the hands of Useless, she still tries to talk with her.
@@ -41,3 +41,6 @@ Chiharu doesn't take anything seriously. She enjoys annoying people while acting
 
 ## Notes
 - Chiharu is under investigation for having an impossible amount of scrip. So far, all audits have come back clean.
+
+
+#X13 #CAINOP #character 

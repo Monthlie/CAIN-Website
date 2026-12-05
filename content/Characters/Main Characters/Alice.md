@@ -37,3 +37,6 @@ UNDER // CONSTRUCTION
 - [[Blanc]]. It's her mentor, the one she's spent most her time with when she wasn't on her own.
 ## Notes
 - Despite being tinted, she has trouble seeing without her glasses
+
+
+#playercharacter #X13 #CAINOP 

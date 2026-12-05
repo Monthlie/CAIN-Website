@@ -25,3 +25,5 @@ The players bully traumatized children
 - We stop as the fight brings the entire temple crashing down.
 
 Leads to [[Episode 3 Racked with Pain]]
+
+#sessionrecap #stainedheart 
