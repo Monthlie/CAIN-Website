@@ -30,7 +30,7 @@ Your Handler. She is a Part-Time Exorcist who helps process, train, and mentor n
 In an organization where most operatives burn out or die young, Blanc has carved out a rare reputation for her bright demeanor, spotless hunt record, and impeccable professionalism. Because she works remarkably well with others, CAIN frequently assigns her to Facility X13 to train and oversee green Assets rather than deploying her to the front lines. The work is arduous and tedious, but Blanc claims being a Handler is an opportunity to sate her endless curiosity.
 
 **Likes:** New experiences, animals
-**Dislikes:** Bad things, Nihilism
+**Dislikes:** Paperwork, Chewy food
 
 ## Abilities
 - UNDER // CONSTRUCTION

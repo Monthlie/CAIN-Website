@@ -1,31 +1,23 @@
 ```
 ---
-title: Mira Vell
-subtitle: Harbormaster of Rivertown
-image: mira-vell.jpg
-tags: [character, rivertown]
-born: 1142 AR
-affiliation: "[[Smugglers' Guild]]"
-secret: "||Informant for the crown||"
+"IT'S NOT FAIR, NOT FAIR, NOT FAIR! Why are you piling up on me!?"
 ---
-
-Mira runs the docks of [[Rivertown]] and still owes
-a debt to [[Oren Hale|the old captain]]
 ```
 
+![[wipphotobash.png]]
 > [!infobox | left]
 >  ###### SIN NAME 
 >   |  | 
 >  ---|---| 
-> Type |
-> Form |
-> Category | 
-> Host | 
-> Domains | 
-> Afflictions | 
-> Attacks with |
-> Complicatiosn | 
-> Threats | 
+> Type | ?
+> Form | ?
+> Category | I
+> Host | [[Gwan Byeol]]
+> Domains | A Shuddering Thing Through a Dark Hall, Annihilation of the Wicked, ???, ???
+> Afflictions | ???
+> Attacks with | Machetes, Improvised weapons, sheer strength
 
 
-# Abilities
+# Description
+
+Wonhon is the antagonist of [[Stained Heart Exsanguination | Operation: Stained Heart Exsanguination]]. It has inconsistent abilities not fully belonging to a Hound or Lord. It insists it is [[Gwan Byeol]]'s best friend. It has a rather petty and childish view of right and wrong, and seems to be a little naive... 

@@ -1,3 +1,4 @@
+![[Pasted image 20261204100037.png]]
 *Then I saw "a new heaven and a new earth," for the first heaven and the first earth had passed away, and there was no longer any sea.*
 
 
@@ -10,6 +11,10 @@ What will *you* do, Exorcist?
 
 ---
 You're a Category 2 Exorcist, whether you survived [[Stained Heart Exsanguination| Operation: Stained Heart Exsanguination]] or faced some other trials and tribulations. With Sin manifestation on the rise, you must adapt to a rapidly changing world.
+
+## Making Your Character
+
+If you're making a new character, consider the 
 # Navigation
 
 - [[Characters Hub Page]]

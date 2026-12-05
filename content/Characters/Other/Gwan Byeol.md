@@ -1,6 +1,6 @@
 ```
 ---
-“If everybody knows something is wrong and nobody does anything, doesn't that mean they're okay with it?”
+"..."
 ---
 
 ```
@@ -25,6 +25,10 @@ Gwan Byeol is [[Wonhon]]'s post-mortem Host. She moved from Busan to [[Wolseong]
 
 
 ### Trivia
-- UNDER // CONSTRUCTION
+- After death, her latent Grace kept her body from decomposing.
+- Her likes include light novels.
+- Her dislikes include waiting.
+- Gwan Byeol took writing seriously and wanted to upload her own light novels one day.
+- She tended to skip where it'd be more appropriate to walk.
 
 #wip #character #stainedheart

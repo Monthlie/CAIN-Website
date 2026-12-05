@@ -4,7 +4,7 @@
 ---
 
 ```
-![[download20261101010513.png]]
+![[Pasted image 20261204164641.png]]
 
 > [!infobox | right]
 >  ###### Info 
@@ -26,22 +26,22 @@
 Rebellious and temperamental, Useless is the only operative at [[X13]] to have failed every mission she's been assigned to.
 ## Personality
 
-Brash and abrasive, Useless has few friends in the facility. She hates it when she is referred to by her XID, and insists she is called "Ambika." She constantly tests the patience of her Handler and her fellow Exorcists. Useless is very sensitive about her appearance and dislikes it when her Sin Marks are pointed out to her.
+Brash and abrasive, Useless has few friends in the facility. She hates it when she is referred to by her XID, and insists she is called "Ambika." She constantly tests the patience of her Handler and her fellow Exorcists. Useless is resistant to feedback and very difficult to work with.
+
+**Likes:** Makhanna
+**Dislikes:** CAIN Personnel, her Sin Marks
 ## Abilities
 - Traditional applications of the Tension Blaspheny,
 
 ## Relationships
-- [[Cloudy]]. Sees him like a little brother. They spend the most amount of time together. She wants to save enough scrip for his retirement.
+- [[Cloudy]]. On friendly terms: reportedly, she sees him as a 'younger brother.'
 - [[John]]. Dislikes him.
-- **Tempest.**  His handler. Hates
-- 
+- **Tempest.**  His handler. Hates him.
+- [[Blanc]]. Dislikes her for being 'creepy', but less than her own Handler.
 
 ## Notes
-- Her hair is naturally black. Her eyes are naturally brown. She becomes violent when this is pointed out.
-- She was discovered during "Operation: Burning Dayan"
+- She was recruited by senior exorcists during "Operation: Burning Dayan"
 - She insists on being called "Ambika Devi."
-- She is frequently held in the X13 Cohort A Saferoom.
-- She has caused conflict by demanding religious services cater to her specific preferences.
-- She is under investigation for having an impossible amount of scrip.
+- Her special talent is climbing
 
 #character #X13 #CAINOP

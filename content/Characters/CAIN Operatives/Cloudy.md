@@ -10,7 +10,7 @@
 >   |  | 
 >  ---|---| 
 > XID / CID | Cloudy / X13011250
-> Blasphemy | Enigmata / Erudition
+> Blasphemy | Whisper?
 > Agenda | NA
 > Sex | M
 > HT | 160
@@ -28,8 +28,10 @@ Cloudy is an Exorcist who has been with CAIN since he was a young child. Now, he
 ## Personality
 Quiet and spacey. He constantly mixes up names and events. He tends to look past people while talking to them. Whenever he gives an opinion, he'll look for his speaking partner's approval. Cloudy insists that the Virgin Mary is always with him and helps him on missions. Rarely earns citations.
 
+**Likes:** Cute things, snowy weather
+**Dislikes:** Classical music, Gambling
 ## Abilities
-- He has the power to access [[Palaces the Basement and the Psychic Sea | the Basement]] as well as manipulate the exchange of information. These are valuable abilities to CAIN, but Cloudy requires extensive therapy and training to use it to CAIN standard.
+- He is officially stated to have the Whisper Blasphemy, but all demonstrations of his power contradict it. Cloudy has been known to occasionally sink through the floor. It's nothing to worry about
 
 ## Relationships
 - [[Blanc]]. Sees her like a mother. May have called her mother by accident. 
@@ -37,8 +39,6 @@ Quiet and spacey. He constantly mixes up names and events. He tends to look past
 - [[John]]. Can't tell him and [[Cas]] apart. He gets stressed whenever either of them talk to him.
 ## Notes
 - He is an optimist
-- Cloudy forgot his birthname, but that's okay, he'll ask his mom.
+- Cloudy forgot his birthname, but that's okay, he'll ask his mom. He *did* choose to change his XID to Cloudy as soon as he could.
 - He has undergone Sin Overflow at least three times.
-- Recently, he has been fixated on the idea of meeting his birthmother.
-- He is shuffled between CASTLE and TEMERITY facilities
 #character #X13 #CAINOP

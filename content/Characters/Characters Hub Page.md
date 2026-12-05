@@ -6,11 +6,13 @@
 - [[Zanka]]
 ### Retired Exorcists
 - UNDER // CONSTRUCTION
-##  Cain Operatives
+##  Cain Personnel
 - [[Blanc| Alienor Blanc]] 
 - [[Useless]]
 - [[John]]
 - [[Cloudy]]
+- [[Chiharu]]
+- [[X13 Misc People and XOs]]
 
 ### Civilians
 - [[Gwan Byeol]]
