@@ -14,7 +14,6 @@ configuration:
     - .obsidian
     - z_Templates
     - z_GM
-    - z_images
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
