@@ -4,7 +4,7 @@
 ---
 
 ```
-![[download20261105090739.png]]
+![[z_images/download20261105090739.png]]
 > [!infobox | right]
 >  ###### Info 
 >   |  | 

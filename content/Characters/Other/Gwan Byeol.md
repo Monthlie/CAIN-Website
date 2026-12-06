@@ -4,7 +4,7 @@
 ---
 
 ```
-![[Byeol 1.png]]
+![[z_images/Byeol 1.png]]
 > [!infobox | right]
 >  ###### Info 
 >   |  | 

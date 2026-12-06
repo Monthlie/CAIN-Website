@@ -1,4 +1,4 @@
-![[Pasted image 20261204005851.png]]
+![[z_images/Pasted image 20261204005851.png]]
 # What is the Psychic Sea?
 The mysterious forces behind grace, blasphemies, and sins exist in what some may consider the noosphere, the collective consciousness of humanity.
 

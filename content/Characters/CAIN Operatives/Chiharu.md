@@ -5,7 +5,7 @@
 
 ```
 
-![[download20261206003037.png]]
+![[z_images/download20261206003037.png]]
 > [!infobox | right]
 >  ###### Info 
 >   |  | 

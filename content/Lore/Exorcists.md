@@ -1,4 +1,4 @@
-![[download20261204211936.png]]
+![[z_images/download20261204211936.png]]
 
 *Pictured: X11082301, an Exorcist who consented to having its picture used for reference.*
 

@@ -1,4 +1,4 @@
-![[Pasted image 20261204100037.png]]
+![[z_images/Pasted image 20261204100037.png]]
 *Then I saw "a new heaven and a new earth," for the first heaven and the first earth had passed away, and there was no longer any sea.*
 
 

@@ -15,7 +15,7 @@ If you're making a new character, look below! If you're using an old character a
 *Mothy would like to gently encourage you to talk to your fellow characters to determine what they think of each other. Please? Thank you!*
 
 # Themes to Consider
-![[Pasted image 20261204171311.png]]
+![[z_images/Pasted image 20261204171311.png]]
 
 In this campaign, the main question is "Is joy and love worth experiencing if it will inevitably bring pain?"
 

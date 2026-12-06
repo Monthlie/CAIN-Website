@@ -4,7 +4,7 @@
 ---
 
 ```
-![[Pasted image 20261204164641.png]]
+![[z_images/Pasted image 20261204164641.png]]
 
 > [!infobox | right]
 >  ###### Info 

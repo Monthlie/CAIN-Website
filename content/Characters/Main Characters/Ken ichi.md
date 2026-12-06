@@ -6,7 +6,7 @@
 Mira runs the docks of [[Rivertown]] and still owes
 a debt to [[Oren Hale|the old captain]]
 ```
-![[Pasted image 20261204233036.png]]
+![[z_images/Pasted image 20261204233036.png]]
 > [!infobox | right]
 >  ###### Info 
 >   |  | 

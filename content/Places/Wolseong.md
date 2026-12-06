@@ -6,7 +6,7 @@ A small mountain town about two hours from the closest larger city. It has been 
 Mira runs the docks of [[Rivertown]] and still owes
 a debt to [[Oren Hale|the old captain]]
 ```
-![[plain_Wolseong.png]]
+![[z_images/plain_Wolseong.png]]
 > [!infobox | right]
 > 
 >   |  | 

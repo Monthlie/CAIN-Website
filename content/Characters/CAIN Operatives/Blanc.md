@@ -5,7 +5,7 @@
 
 
 ```
-![[blanc.png]]
+![[z_images/blanc.png]]
 > [!infobox | right]
 >  ###### Info 
 >   |  | 

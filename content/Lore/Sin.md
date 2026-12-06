@@ -1,4 +1,4 @@
-![[Pasted image 20261204001504.png]]
+![[z_images/Pasted image 20261204001504.png]]
 *Pictured: the most insidious Sin of all, ████*
 # Overview
 
