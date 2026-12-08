@@ -1,0 +1,3 @@
+![[Pasted image 20261208012215.png]]
+
+A **Zone** is what is left behind following a Sin Event. The laws of reailty cease to work as they should--drifters and anamolous materials are abundant here, and CAIN sends expedition teams into Zones to retrieve them. Every Zone is enforced by a strictly monitored quarantine, but some Graceless Humans (as well as Binders) manage to slip by and take some of the Zone's secrets for themselves.

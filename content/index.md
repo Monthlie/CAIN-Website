@@ -12,9 +12,6 @@ What will *you* do, Exorcist?
 ---
 You're a Category 2 Exorcist, whether you survived [[Stained Heart Exsanguination| Operation: Stained Heart Exsanguination]] or faced some other trials and tribulations. With Sin manifestation on the rise, you must adapt to a rapidly changing world.
 
-## Making Your Character
-
-If you're making a new character, consider the 
 # Navigation
 
 - [[Characters Hub Page]]
