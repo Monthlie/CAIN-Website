@@ -11,6 +11,7 @@ Source: [Padro's CAIN Nexus Document](https://docs.google.com/document/d/1hPOEUd
 - Additionally, you now have different effects for trauma questions depending on how many you used. These are in addition to the damage dealt, but causes the TQ to not prevent stress. See the following:
 	- 1 used: Tick a complication for 2 (4) slashes, or automatically reduce the difficulty or add +2d to the resolving roll of a threat that originates from the SIN, its traces or its palace. 
 	- 2 used: When instant death is inflicted by the SIN or its traces, flip a coin and call a side. If the right side is called, ignore that instance of death, unless it is unignorable. This supersedes other effects that work like this.
+---
 
 ## Overseeing
 

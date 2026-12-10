@@ -22,5 +22,6 @@ You're a Category 2 Exorcist, whether you survived [[Stained Heart Exsanguinatio
 
 ## Sources
 - Cain 1.4
+- Games for freaks 1-4
 - Harpocrates Dossier
-- 
+- Any homebrew, but it needs my approval first.

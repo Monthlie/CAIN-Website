@@ -16,4 +16,7 @@ THIS IS AN AUTOMATED REPLY. I AM OUT OF THE OFFICE RIGHT NOW. I WILL RESPOND ONC
 
 ## Description
 
-Administrator Kimich is the AUTHORITY representative for [[X13]]. He is a figure heard of more than heard from.
+Administrator Kimich is the AUTHORITY representative for [[X13]]. Rarely on-Site, he is nonetheless a figure who inspires dread in everyone from Hanlders to Custodians.
+
+### Trivia
+- For Last Year's Secret Santa, he wnated a bottle of wine

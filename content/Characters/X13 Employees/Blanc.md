@@ -33,7 +33,7 @@ In an organization where most operatives burn out or die young, Blanc has carved
 **Dislikes:** Paperwork, Chewy food
 
 ## Abilities
-- UNDER // CONSTRUCTION
+- Standard Blasphemy Abilities
 ## History
 - She has been with CAIN for at least a decade.
 ## Relationships

@@ -17,16 +17,16 @@
 > HT | 150 cm
 > WT | 50 kg
 > Age | 26
-> Category | II
+> Category | I
 > Affiliation | [[CAIN]]
 > Status |  Alive
 
 
 ## Description
-Chiharu is a young woman with a noticeable scar across her face apart of Cohort A in X13. She  is a relatively recent addition and has become notorious for getting other Exorcists into trouble by intentionally agitating them. Since she makes no attempts to fight back or make the first punch, she never gets into trouble.
+Chiharu is another Exorcist in X13's Cohort A. She has been in CAIN since she was a teenager, and her personality has only become more rotten with time.
 
 ## Personality
-Chiharu doesn't take anything seriously. She enjoys annoying people while acting calm and polite. She seems to thrive off of negative attention.
+Chiharu is a flighty, spiteful person who doesn't appear to take anything seriously. Chiharu intentionally tries to upset and trigger people, and seems to get a kick out of getting others in trouble by pushing them just enough to get them to attack her while technically not doing anything wrong herself.
 
 ## Abilities
 - Chiharu has bound a Sin called 'Hack Writer.' It oscillates between excessively praising her to excessively berating her.

@@ -25,6 +25,7 @@ In this campaign, the main question is "Is joy and love worth experiencing if it
 - Jujutsu Kaisen 
 - [This song in particular, and all of Ferry's Parties are For Losers Series](https://youtu.be/K7lR1oLX07E?si=eruX3XAeibTLUnHA)
 - Shonen anime conventions
+- Roadside Picnic (very good book!)
 # Advancing your Character
 
 **Creating an Exorcist at CAT 2+**

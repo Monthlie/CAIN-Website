@@ -1,11 +1,4 @@
-```
----
-A small mountain town about two hours from the closest larger city. It has been attracting newcomers due to its affordable housing and friendly community.
----
 
-Mira runs the docks of [[Rivertown]] and still owes
-a debt to [[Oren Hale|the old captain]]
-```
 ![[z_images/plain_Wolseong.png]]
 > [!infobox | right]
 > 
@@ -18,7 +11,7 @@ a debt to [[Oren Hale|the old captain]]
 
 # Overview
 
-Wolseong is the setting of [[Stained Heart Exsanguination | Operation: Stained Hunt Exsanguination]]. It is a small town that is quite isolated from the larger cities, so it has grown to be self-sufficient. The **Tan Family** runs the local clinic and has a hand in most of the town's operations.
+Wolseong is the setting of [[Stained Heart Exsanguination | Operation: Stained Hunt Exsanguination]]. About an hour's drive from Busan, it is somewhat isolated from the larger cities. The city has only recently begun to grow in population due to its affordability and good education, so people priced out of other places have begun resettling here.
 
 ### Places of Interest
 - Wolseong Middle School. Where Tan Su-Ji was murdered and the location of Wonhon's Palace in the 3rd floor girl's restroom.
@@ -31,6 +24,12 @@ Wolseong is the setting of [[Stained Heart Exsanguination | Operation: Stained H
 - **Tan Chulmul and Misook.** The patriarch and matriarch of the Tan family. They didn't believe their daughter could do any wrong.
 - **Mr Choi.** Targeted by Wonhon. Helped Mok Taehyun, Tan Su-ji, and So Ri-Na cover up the death of Gwan Byeol.
 
+
+## Post-Hunt
+
+- The brutal murders were excused on a Busan-based gang Gwan Byeol's father was formerly affiliated with. 
+- The mob violence that the town descended into, however, was not covered up at all. In the public consciousness, the residents believed they had lost control of themselves and turned against each other. About thirty civilians died completely outside of Wonhon's hands.
+- With the local temple destroyed (and its caretaker assumed dead), people began to see the town as cursed and would move out to other cities.
 
 
 #wip #location #stainedheart 

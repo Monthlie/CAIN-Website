@@ -34,7 +34,10 @@ Cas is an outwardly friendly and outgoing person that has a knack for connecting
 ## History
 - UNDER // CONSTRUCTION
 ## Relationships
-- UNDER // CONSTRUCTION
+- [[Zanka]]:  Cas's likes talking to Zanka since he doesn't shy away from sharing his thoughts on humanity. Cas believes humanity is more than ugliness but appreciates Zanka's views.
+- [[Hong Woojin | Hong Woo-Jin]]: Finds him easy to talk to, but finds his belief that CAIN's methodology is 'necessary' too restricting, especially since Hong Woo-Jin lived a full life up until recently.
+- [[Ken ichi | Ken'ichi]]:  Envious of his attachment to the Sun. Has attempted to coax his true feelings without success.
+- [[Alice]]: No strong feelings
 ## Notes
 - Cold to the touch, great cup holder
 - Cas doesn't have a canon height (that I remember) and weight so I just gave him Roland's height
