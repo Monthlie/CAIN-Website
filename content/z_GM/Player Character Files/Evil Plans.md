@@ -1,0 +1,3 @@
+- Ivan Whatever, Michil's dad, will be the 'face' of the neutral side of this conflict
+- Mr Ogre Host should be related to Michil's dad
+- 

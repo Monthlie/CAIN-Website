@@ -1,5 +1,17 @@
-# General Outline
-|                                                                                            |           |       |                         |      |
-| ------------------------------------------------------------------------------------------ | --------- | ----- | ----------------------- | ---- |
-| First                                                                                      | Second    | Third | Fourth (finish level 2) | Five |
-| Toad, Introduce Under // Heaven. They are collecting Sins to combine and reach Apothesosis | Ogre Hunt |       |                         |      |
+- I was inspired by SMT, so in my head there are three main ending states. So, the Sin manifests, basically 99% percent of the people get the EoE goop treatment (or maybe Mother treatment, this part is also a little half-baked...) but the last Hunt would depend on who they decide to align with.  
+    CAIN is more or less the law route. You fight U//H, you fight Love. If Love is executed, humanity ascends/emotions don't exist anymore and the stain is wiped away. Yay!  
+    U // H would be the chaos route. You fight strong CAIN operatives then you have to fight the Gigapede or whatever. Bind it, and they are able to make a world without humans and without CAIN. Yay!  
+    Then, they could choose to piss everyone off. You fight...everyone, and I'm thinking that the endgame there is sparing it. Those details are also kind of fuzzy, but I remember seeing some homebrew that's basically the P4 palaces, so maybe I'd have the Exorcists face themselves, use those questions to spare the Sin...again, half baked. It just leaves and the world is changed forever. Just like EoE, people can leave the goop or Mother if they have the will too. The psychic sea and the real world are intertwined, and normal humans are affected enough that at the very least, they can see Sins without brain damage. Yay!
+    
+- ## Mothy
+    
+     
+    
+    So, I had an idea for an overarching plot for my campaign, though I need to iron out some details. If you're playing with me....don't click thanks.  
+    You know that one Sin with the big red axe on in the book? I basically made that the progenitor Sin in my game, called 'Love.' The story goes that Eve eating the fruit of knowledge brought Love into the world, and then came Sin. Incidentally, CAIN nicknames the most notorious Binders 'Eve.' Anyway, in my game, every Sin is a part of Love, but they transform into the types we know since no Host has that kind of power. Through divinations and lots of research, CAIN came to realize a few things.  
+    The emergence of the four XK-Class Blasphemies portends that the barrier between the real world and the Psychic Sea is shallow enough for Love to be brought into the real world. If they can artifically create a suitably powerful Host, Love itself will manifest instead of the types we know. To achieve that, they've been hooking up Hosts/unlucky XOs/graced individuals to machines, keeping them alive and infecting them with Mother so they can be a Hive Mind to count as 'one host.' I imagine the Palace would be in the Basement (from the Harp Dossier). CAIN also has been using similar technology to give operatives false backstories to experiment with what motivations make them more effective/ if that could make them good future targets of their operation.  
+    UNDER // HEAVEN, through espionage or defectors find out what CAIN is planning. They don't want to stop CAIN from bringing Love into the world, but they want to bind it. Binding the original Sin would frankly be impossible, so I'm thinking they want to make a super strong sin that can disrupt CAIN's operations enough that somehow Love inhabits the GigaSin instead? I'm not going to lie this part of the plot hasn't been thought out very well.  
+    But this is an idea I'm very excited about, though the UNDER // HEAVEN aspect is very half-baked.
+    
+
+- 

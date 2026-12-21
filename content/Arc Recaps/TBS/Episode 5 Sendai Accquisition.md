@@ -1,0 +1,34 @@
+
+- We start with a Cold Open with the Binders at a birthday party. Essentially, their objective is to 'stall for time' since their leader predicted that some CAIN operatives will be coming soon.
+- An Authority Member, for whatever reason, wants the others to snitch on each other if they exhibit any 'risk behaviors.'
+- Zanka's Centipede is being tested in its problem solving capability, and for some reason the researchers are interested in seeing how Zanka interacts with animals...
+- Anyway, at the briefing, Blanc shows them a video of the owner of a loan shark company named Mr. Okura apologizing for exploiting people and vowing to dedicate all of his life savings to charitable funds 
+- Several loan shark agencies have closed in similar ways becoming a joint charity, and people are taking advantage of the free money. Better stop that before the Japanese economy is destroyed!
+- Make it to Sendai
+- Long line, go to Everyday Pay Loans. There, there is a huge line around the block for the free grants being given out.
+- There are 'flashes' of grace coming from the surveillance cameras. Through some Sorcerer thing or something, Zanka knows that somebody is using Erudition, an information based and surveillance blasphemy.
+- Zanka's centipede breaks the cameras in the area, but it itself isn't able to go unnoticed.
+- Ken + Cas go through the back to sneak in since they don't want to wait in line
+- Michil + Joan + Zanka try to get in through other means
+- The three of them pretend to be a blind woman (well, Joan is blind for real, but she pretends to be old) and threatens the girl working there to have them speak to a manager. Michil had used his blasphemy to predict how that was going to go.
+- They talk to the manager, a flighty woman by the name of Saito Minako (I think), they learn that the manager had a sudden 'change of heart' and gave up everything. 
+- Joan discovers that the contract people have to sign for the grants have psychic writings say that if you sign it, you belong to Rodion. It's a little unclear how Sins know their own names...something something psychic sea. Anyway, Michil uses a fake name and they receive a large check.
+- Meanwhile, Cas and Ken'ichi sneak through the back. They get caught by the janitor, but are EVENTUALLY able to convince him they're meant to be there. After distracting the security, they talk to Mr. Okane, the owner of the business. He doesn't have anything. THEY TOOK EVERYTHING FROM HIM! EVEN HIS CLOTHES!
+- Mr. Okane reveals he felt compelled to do all of this after suddenly having a severe panic attack alone one night.
+- He doesn't WANT to be giving up everything, but feels the same panic whenever he thinks of going against it.
+- For instance, he says there are two types of people in the world: those on top, and those who must be stepped on to ascend higher.
+- Cas obtains a list of the clientle from the records.
+- He found a memo on his laptop giving him instructions of what he can do, which he also felt compelled to follow.
+- Cas/Ken'ichi tell him he'll totally get his free will and money back.
+- The group reconvenes, and after exchanging info, they go Killer Whale Loans to investigate there.
+- This business is currently closed. There, Mr. Okura more or less gives them the same story. After meeting with his goons, he has a sudden panic attack and felt compelled to go on live television and give up everything.
+- Mr. Okura seems to see it as 'punishment from God.'
+- After cross-referencing records, they find a person who was a client of both agencies, and more, though they had no current debt. His name is Yoku Kensaku.
+- They go to his address, an apartment in the outskirts of Sendai. They get there via taxi. While driving there, the owner of Happy Sakura Loans, Mrs. Sakura, gives a similar apology and promise.
+- Yoku's door is booby-trapped, and a homemade bomb goes off the moment Cas unlocks the door. He's able to mitigate most of the explosion through his blasphemy, but he does have some infected cuts. 
+- Meanwhile, Joan notices there are two Grace-sensitive people in the complex. One next door, one a bit away in the complex. But uh oh, some false Sins come out of nowhere and start attacking citizens!
+- Zanka decides to go after the other grace-sensitive person who flees since the first appears to be oblivious.
+- The group fights the Sins and Ken'ichi once again makes the Hard roll condition useless.
+- Zanka chases after the Grace user using a convenient motorcycle. Though the user used Grace to pull him off his bike and force him to fall, his Centipede (whose name I will note later), is able to effectively catch + stop the Grace user's motorcycle, which sends him flying (though he uses Tear to land safely.)
+- The Grace user comments that Zanka's Sins is 'scary' and that he's 'on the wrong side,' which Zanka expresses confusion towards. This confuses the Grace user enough to not immediately attack him. (He has a homemade nailgun for a weapon btw. He's also a highschool student or wears the uniform for fun, but is a senior.) Exposition incoming?
+- We end with one False Sin dead and the police/ambulance totally on the way considering the False Sins were popping people like balloons.

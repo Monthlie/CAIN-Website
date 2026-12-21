@@ -1,4 +1,4 @@
-- [[index | Premise]]
+- [[index`| Premise]]
 - [[House Rules]]
 - [[Making Your Character]]
 - [[Downtime]]

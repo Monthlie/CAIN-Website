@@ -1,0 +1,2 @@
+- After mission, anyone hurt is taken to the onsite clinic. If it's urgent, they're rushed to the hospital instead. The amount of time doesn't matter mechanically
+- Mr Boss will call them in to ask what occurred. They want to catch the others in a lie

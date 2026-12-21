@@ -9,7 +9,7 @@
 >  ###### Info 
 >   |  | 
 >  ---|---| 
-> XID / CID |
+> XID / CID | Hollow Thief
 > Blasphemy | Ardence
 > Agenda | Moth
 > Sex | M

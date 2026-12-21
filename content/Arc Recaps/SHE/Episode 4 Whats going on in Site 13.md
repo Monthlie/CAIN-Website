@@ -1,0 +1,5 @@
+- Michil and Joan are introduced to CAIN and the group. They're told to become acquainted with the others 
+- Michil and Joan become aqcuainted with the other XOs while they're doing 'self-study'
+- After talking, they spend some time training together in the gym room. Everyone except for Joan trains
+- Cas and Zanka spar, and Zanka barely wins
+- Ken'ichi and Michil are evenly matched.
